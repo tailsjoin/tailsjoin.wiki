@@ -1,1 +1,2 @@
-Welcome to the tailsjoin wiki!
+##TailsJoin wiki.
+###See sidebar.
