@@ -1,6 +1,6 @@
 #[JoinMarket](https://github.com/chris-belcher/joinmarket) Send Payment Guide For [Tails](https://tails.boum.org)
 
-This guide is written to walk you through possibly the simplest use case for JoinMarket/CoinJoin: someone has purchased bitcoin from somewhere, and they would like how they spend it to remain private. 
+This guide is written to walk you through possibly the simplest use case for JoinMarket/CoinJoin: someone has purchased bitcoin from somewhere, and they would like the way they spend it to remain private. While using the Tails operating system. 
 
 This guide is for use after running the tailsjoin.sh script successfully. Instructions for that can be found [here](https://github.com/tailsjoin/tailsjoin/blob/master/README.md). More detailed information on general use of these scripts can be found in the JoinMarket [wiki](https://github.com/chris-belcher/joinmarket/wiki).
 
