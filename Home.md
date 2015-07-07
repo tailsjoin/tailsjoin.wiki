@@ -4,6 +4,8 @@ Tailsjoin is simply a [script](https://github.com/tailsjoin/tailsjoin) to instal
 
 ###What is JoinMarket?
 
+https://github.com/chris-belcher/joinmarket
+
 JoinMarket is open source, decentralized, cryptographically secure smart
 contracts that allows for obfuscated bitcoin transactions using CoinJoin
 at an extremely small fee.
