@@ -1,4 +1,4 @@
-#[JoinMarket](https://github.com/chris-belcher/joinmarket) Send Payment Guide For [Tails](https://tails.boum.org)
+##[JoinMarket](https://github.com/chris-belcher/joinmarket) Send Payment Guide For [Tails](https://tails.boum.org)
 
 This guide is written to walk you through possibly the simplest use case for JoinMarket/CoinJoin: someone has purchased bitcoin from somewhere, and they would like the way they spend it to remain private. While using the Tails operating system. 
 
