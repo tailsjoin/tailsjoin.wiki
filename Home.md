@@ -1,6 +1,6 @@
-###What is TailsJoin?
+###What is Tailsjoin?
 
-TailJoin is simply a [script](https://github.com/tailsjoin/tailsjoin) to install the crypto dependencies (libsodium) and upgrade numpy (1.6 > 1.9.2) automatically in Tails to be able to use JoinMarket for CoinJoin transactions. I also wrote a [guide](https://github.com/tailsjoin/tailsjoin/wiki/Send-Payment-Guide) to get users started on Tails.
+Tailsjoin is simply a [script](https://github.com/tailsjoin/tailsjoin) to install the crypto dependencies (libsodium) and upgrade numpy (1.6 > 1.9.2) automatically in Tails to be able to use JoinMarket for CoinJoin transactions. I also wrote a [guide](https://github.com/tailsjoin/tailsjoin/wiki/Send-Payment-Guide) to get users started on Tails.
 
 ###What is JoinMarket?
 
