@@ -7,7 +7,7 @@ Tailsjoin is simply a [script](https://github.com/tailsjoin/tailsjoin) to instal
 https://github.com/chris-belcher/joinmarket
 
 JoinMarket is open source, decentralized, cryptographically secure smart
-contracts that allows for obfuscated bitcoin transactions using CoinJoin
+contracts that allows for obfuscated bitcoin transactions using [CoinJoin](https://en.bitcoin.it/wiki/CoinJoin)
 at an extremely small fee.
 
 For you JoinMarket is an alternative to tumbling at a small fraction of
@@ -33,7 +33,7 @@ obfuscated way (by using the `sendpayment.py` script).
 There are three main scripts that I will briefly describe:
 `wallet-tool.py`, `sendpayment.py`, and `yieldgenerator.py`.
 
-* Wallet Tool - Generates a 12 word bip32 (eg. electrum) and encrypts it
+* Wallet Tool - Generates a 12 word (bip32) seed and encrypts it
 with a passphrase. The seed can be used to recreate addresses and private
 keys just as with electrum. **YOU WILL ONLY EVER SEND TO ADDRESSES
 GENERATED WITH THIS SEED OR ANOTHER ADDRESS THAT YOU CHOOSE.** 
