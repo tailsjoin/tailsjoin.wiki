@@ -2,7 +2,7 @@
 
 This guide is written to walk you through possibly the simplest use case for JoinMarket/CoinJoin: someone has purchased bitcoin from somewhere, and they would like the way they spend it to remain private while using the Tails live operating system. 
 
-This guide is for use after running the tailsjoin.sh script successfully. Instructions for that can be found [here](https://github.com/tailsjoin/tailsjoin/blob/master/README.md). More detailed information on general use of these scripts can be found in the JoinMarket [wiki](https://github.com/chris-belcher/joinmarket/wiki).
+This guide is for use after running the `tailsjoin.sh` script successfully. Instructions for that can be found [here](https://github.com/tailsjoin/tailsjoin/blob/master/README.md). More detailed information on general use of these scripts can be found in the JoinMarket [wiki](https://github.com/chris-belcher/joinmarket/wiki).
 
 ####Step One
 
@@ -35,7 +35,7 @@ The `-C` flag selects the cheapest possible option for us, and the `-N 4` choose
 
 That is the basics of sending a coinjoin payment using joinmarket. For improved privacy you could do repeated coinjoin transactions to your own addresses with random wait times in between, and then to your destination. There are some other useful options that I use which I will briefly explain now.
 
-* Dump all used and new addresses balances and private keys.
+* Dump all used and new addresses, balances, and private keys.
 
 `torify python -p wallet-tool.py <wallet_file> displayall`
 
