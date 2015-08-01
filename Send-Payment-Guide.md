@@ -31,11 +31,11 @@ Now we have some options that will be explained in greater detail in the JoinMar
     
 The `-P` flag allows us to choose our makers one at a time so we can evaluate their fee and miner fee contribution, the `-N 4` chooses 4 makers to coinjoin with.
 
-* <wallet_file> - The name we chose for our wallet in step one.
+* `<wallet_file>` - The name we chose for our wallet in step one.
 
-* <amount_in_satoshis> - The amount you're sending. Remember to have 8 places after the decimal. Example: 1.0 BTC = 100000000
+* `<amount_in_satoshis>` - The amount you're sending. Remember to have 8 places after the decimal. Example: 1.0 BTC = 100000000
 
-* <destination_address> - The bitcoin address that is to receive the funds.
+* `<destination_address>` - The bitcoin address that is to receive the funds.
 
 ---
 
