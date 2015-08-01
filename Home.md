@@ -44,8 +44,9 @@ easily imported/swept into other clients if need be.*
 
 * Send Payment Tool - Allows you to send funds from the wallet created
 with the wallet tool with makers idleing in the pit. You can choose how
-many participants per payment (default is 2). Another popular option is
-`-C` which gives automatically selects the cheapest orders.
+many participants per payment (default is 2). I suggest always using the
+`-P` option as it allows you to manually pick the makers you will use
+(explained in more detail [here](https://github.com/tailsjoin/tailsjoin/wiki/Send-Payment-Guide))
 
 * Yield Generator Tool - Allows persons holding bitcoin to fund their
 JoinMarket wallet and allow the script to coordinates transactions for
