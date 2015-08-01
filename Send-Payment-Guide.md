@@ -27,9 +27,15 @@ Now we can send some funds to wherever you'd like. If you have persistence enabl
 
 Now we have some options that will be explained in greater detail in the JoinMarket wiki linked to above. For our case we will use a simple, but effective method. Again prefaced with `torify`.
 
-    torify python sendpayment.py -C -N 4 <wallet_file> <amount> <address>
+    torify python sendpayment.py -P -N 4 <wallet_file> <amount_in_satoshis> <destination_address>
     
-The `-C` flag selects the cheapest possible option for us, and the `-N 4` chooses 4 others to coinjoin with.
+The `-P` flag allows us to choose our makers one at a time so we can evaluate their fee and miner fee contribution, the `-N 4` chooses 4 makers to coinjoin with.
+
+* <wallet_file> - The name we chose for our wallet in step one.
+
+* <amount_in_satoshis> - The amount you're sending. Remember to have 8 places after the decimal. Example: 1.0 BTC = 100000000
+
+* <destination_address> - The bitcoin address that is to receive the funds.
 
 ---
 
