@@ -46,9 +46,7 @@ easily imported/swept into other clients if need be.*
 
 * Send Payment Tool - Allows you to send funds from the wallet created
 with the wallet tool with makers idleing in the pit. You can choose how
-many participants per payment (default is 2). I suggest always using the
-`-P` option as it allows you to manually pick the makers you will use
-(explained in more detail [here](https://github.com/tailsjoin/tailsjoin/wiki/Send-Payment-Guide)).
+many participants per payment (default is 2 others and yourself).
 
 * Yield Generator Tool - Allows persons holding bitcoin to fund their
 JoinMarket wallet and allow the script to coordinates transactions for
@@ -76,7 +74,7 @@ transaction and you reject it and start over. I've only seen this happen
 from unresponsive (timed out) bots. The reputation system will fix this.
 
 At the moment, JoinMarket works on Windows, and Linux (including Tails!).
-This project is still young (about 7 months), and is still being heavily
+This project is still young (~1 year), and is still being heavily
 developed. There is a tumbler script already included, but it hiccups if
 a makers bot becomes unresponsive, and you may have to run it again. The
 reputation system will fix this.
