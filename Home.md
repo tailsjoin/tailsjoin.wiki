@@ -27,7 +27,7 @@ as a hidden service). A makers bot simply sits and waits for a person
 that would like to send an obfuscated payment.
 
     You can see a list of makers, their asking fee, and the min/max btc they
-have available for transactions [here](http://bitcoin-p2pool.com/joinmarket_orderbook.html) or [here](http://ruc47yiosooolrzw.onion:62601/) as a hidden service.
+have available for transactions [here](http://bitcoin-p2pool.com/joinmarket_orderbook.html), or [here](http://ruc47yiosooolrzw.onion:62601/) as a hidden service.
 
 2.    Taker - A person wishing to send funds to a bitcoin address in an
 obfuscated way (by using the `sendpayment.py` script).
