@@ -68,7 +68,7 @@
 
 ####A. Send payment command: `torify python sendpayment.py <options> <wallet_file> <amount_satoshis> <destination_address>`
 
-![](http://s14.postimg.org/kv9cxyr7x/17_send_payment.jpg)
+![](http://s4.postimg.org/g1f3xbhe3/17_send_payment.png)
 
 * `<options>` - In this example I used the options `-N 5` and `-f 20000`.
 
