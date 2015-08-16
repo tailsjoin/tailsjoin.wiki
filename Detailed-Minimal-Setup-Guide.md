@@ -66,9 +66,9 @@
 
 ##Step Six: Send Payment
 
-####A. Send payment command: `sudo torify python sendpayment.py <options> <wallet_file> <amount_satoshis> <destination_address>`
+####A. Send payment command: `torify python sendpayment.py <options> <wallet_file> <amount_satoshis> <destination_address>`
 
-![](https://infotomb.com/ikizt.png)
+![](http://postimg.org/image/kv9cxyr7x/)
 
 * `<options>` - In this example I used the options `-N 5` and `-f 20000`.
 
