@@ -80,7 +80,7 @@
 
 ####B. Check fees carefully before accepting.
 
-![](https://infotomb.com/79w4e.png)
+![](https://infotomb.com/jxk1b.png)
 
 ####C. Successful transaction!
 
