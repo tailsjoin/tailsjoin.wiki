@@ -70,11 +70,11 @@
 
 ![](https://infotomb.com/6bu5x.png)
 
-* `<options>` - In this example I used the options `-N 5` and `-f 20000`.
++ `<options>` - In this example I used the options `-N 5` and `-f 20000`.
 
-    `-N 5` - Send with 5 makers for added privacy. Default without the option added is 2.
+  - `-N 5` - Send with 5 makers for added privacy. Default without the option added is 2.
 
-    `-f 20000` - Double miner fee because this is a larger transaction.
+  - `-f 20000` - Double miner fee because this is a larger transaction.
 
 * `<amount_satoshis>` - In this example I used `1000000`. That is .01 BTC.
 
