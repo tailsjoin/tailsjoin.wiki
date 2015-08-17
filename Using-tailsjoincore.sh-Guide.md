@@ -1,1 +1,0 @@
-# tailjoincore.sh
