@@ -9,7 +9,7 @@
 https://github.com/chris-belcher/joinmarket
 
 JoinMarket is open source, decentralized, cryptographically secure smart
-contracts that allows for obfuscated bitcoin transactions using [CoinJoin](https://en.bitcoin.it/wiki/CoinJoin)
+contracts that allow for obfuscated bitcoin transactions using [CoinJoin](https://en.bitcoin.it/wiki/CoinJoin)
 at an extremely small fee.
 
 For you JoinMarket is an alternative to tumbling at a small fraction of
