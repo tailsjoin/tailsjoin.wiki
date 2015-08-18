@@ -83,7 +83,7 @@ reputation system will fix this.
 
 * Electrum plugin
 
-* Bitcoin core plugin
+* Bitcoin Core/XT plugin
 
 * Support for multisig addresses
 
