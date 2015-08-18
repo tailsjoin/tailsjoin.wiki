@@ -1,3 +1,3 @@
-# tailjoincore.sh
+# tailjoin-fullnode.sh
 
 Coming...some day.
