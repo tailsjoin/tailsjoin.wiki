@@ -2,7 +2,7 @@
 
 * [Tailsjoin.sh](https://github.com/tailsjoin/tailsjoin/blob/master/tailsjoin.sh) is a script to install the crypto dependencies (libsodium) and upgrade numpy (1.6 > 1.9.2) automatically in Tails to be able to use JoinMarket for CoinJoin transactions. This script is for a minimal setup that will use blockr.io for blockchain lookups. I also wrote a [guide](https://github.com/tailsjoin/tailsjoin/wiki/Send-Payment-Guide) to get users started on Tails.
 
-* [Tailsjoin-fullnode.sh](https://github.com/tailsjoin/tailsjoin/blob/master/tailsjoin-fullnode.sh) is a script to download Bitcoin core, verify the integrity of the file, and install JoinMarket and it's dependencies in Tails. This option offers more privacy, control, options, and ease of use. It is also the [best practice](https://github.com/chris-belcher/joinmarket/wiki/Running-JoinMarket-with-Bitcoin-Core-full-node). This script requires that you have enough space, either locally or on external media, to store the entire blockchain (60GB~).
+* [Tailsjoin-fullnode.sh](https://github.com/tailsjoin/tailsjoin/blob/master/tailsjoin-fullnode.sh) is a script to download Bitcoin Core/BitcoinXT, verify the integrity of the file, and install JoinMarket and it's dependencies in Tails. This option offers more privacy, control, options, and ease of use. It is also the [best practice](https://github.com/chris-belcher/joinmarket/wiki/Running-JoinMarket-with-Bitcoin-Core-full-node). This script requires that you have enough space, either locally or on external media, to store the entire blockchain (60GB~).
 
 ###What is JoinMarket?
 
