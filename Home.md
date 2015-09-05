@@ -95,9 +95,9 @@ reputation system will fix this.
 
 JoinMarket Github: https://github.com/chris-belcher/joinmarket
 
-Subreddit: www.reddit.com/r/joinmarket
+Subreddit: https://reddit.com/r/joinmarket
 
-Twitter: www.twitter.com/joinmarket
+Twitter: https://twitter.com/joinmarket
 
 JoinMarket Wiki: https://github.com/chris-belcher/joinmarket/wiki
 
