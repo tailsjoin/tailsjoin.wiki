@@ -1,6 +1,8 @@
 #Detailed Guide For Minimal Setup
 
-##Step One: Starting Tails
+---
+
+#Step One: Starting Tails
 
 ####A. You must start Tails with "Yes" for "More options" (persistence is optional).
 
@@ -10,7 +12,7 @@
 
 ![](https://github.com/tailsjoin/tailsjoin-wiki-pics/blob/master/2_adminpass.png)
 
-##Step Two: Get The Code/Verify
+#Step Two: Get The Code/Verify
 
 ####A. Open a terminal and run this code: `git clone https://github.com/tailsjoin/tailsjoin`
 
@@ -28,7 +30,7 @@
 
 ![](https://github.com/tailsjoin/tailsjoin-wiki-pics/blob/master/7_verify.png)
 
-##Step Three: Run Script
+#Step Three: Run Script
 
 ####A. Run: `./tailsjoin.sh`
 
@@ -42,7 +44,7 @@
 
 ![](https://github.com/tailsjoin/tailsjoin-wiki-pics/blob/master/10_finish-script.png)
 
-##Step Four: Generate A JoinMarket Wallet
+#Step Four: Generate A JoinMarket Wallet
 
 ####A. Enter joinmarket folder: `cd ../joinmarket`
 
@@ -54,7 +56,7 @@
 
 ####C. **BACKUP YOUR SEED!!** **BACKUP YOUR SEED!!** **BACKUP YOUR SEED!!** **BACKUP YOUR SEED!!**
 
-##Step Five: Fund JoinMarket Wallet
+#Step Five: Fund JoinMarket Wallet
 
 ####A. List addresses in JoinMarket wallet: `torify python wallet-tool.py <wallet_file>`
 
@@ -64,7 +66,7 @@
 
 ![](https://github.com/tailsjoin/tailsjoin-wiki-pics/blob/master/14_first-addy-funded.png)
 
-##Step Six: Send Payment
+#Step Six: Send Payment
 
 ####A. Send payment command: `torify python sendpayment.py <options> <wallet_file> <amount_satoshis> <destination_address>`
 
@@ -86,4 +88,4 @@
 
 ![](https://github.com/tailsjoin/tailsjoin-wiki-pics/blob/master/17_sent-payment.png)
 
-* Check out the transaction: `bd1a795f4899e01ac0ab6093f383fd5a63237ca4192c8bb89d42b5db1d9f39fd`
+* Check out the transaction I did in my example on a block explorer: `bd1a795f4899e01ac0ab6093f383fd5a63237ca4192c8bb89d42b5db1d9f39fd`
