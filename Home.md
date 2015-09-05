@@ -91,8 +91,6 @@ reputation system will fix this.
 
 * Further decentralization by adding more irc servers
 
-* Switching to Peter Todds bitcoin library
-
 ---
 
 JoinMarket Github: https://github.com/chris-belcher/joinmarket
