@@ -51,4 +51,4 @@ That is the basics of sending a coinjoin payment using joinmarket. For improved 
     
 * Restore a wallet from seed.
 
-`python wallet-tool.py restore`
+`python wallet-tool.py recover`
