@@ -2,7 +2,7 @@
 
 * [Tailsjoin.sh](https://github.com/tailsjoin/tailsjoin/blob/master/tailsjoin.sh) is a script to install the crypto dependencies (libsodium) and JoinMarket on the TAILS operating system. This script is for a minimal setup that will use blockr.io for blockchain lookups. I also wrote a [guide](https://github.com/tailsjoin/tailsjoin/wiki/Send-Payment-Guide) to get users started on Tails.
 
-* [Tailsjoin-fullnode.sh](https://github.com/tailsjoin/tailsjoin/blob/master/tailsjoin-fullnode.sh) is a script to download Bitcoin Core/BitcoinXT, verify the integrity of the file, and install JoinMarket and it's dependencies in Tails. This option offers more privacy, control, options, and ease of use. It is also the [best practice](https://github.com/chris-belcher/joinmarket/wiki/Running-JoinMarket-with-Bitcoin-Core-full-node). This script requires that you have enough space, either locally or on external media, to store the entire blockchain (60GB~).
+* [Tailsjoin-fullnode.sh](https://github.com/tailsjoin/tailsjoin/blob/master/tailsjoin-fullnode.sh) is a script to download Bitcoin Core/BitcoinXT, verify the integrity of the file, and install JoinMarket and it's dependencies in Tails. This option offers more privacy, control, options, and ease of use. It is also the [best practice](https://github.com/chris-belcher/joinmarket/wiki/Running-JoinMarket-with-Bitcoin-Core-full-node). This script requires that you have enough space, either locally or on external media, to store the entire blockchain (50GB~).
 
 ###What is JoinMarket?
 
@@ -70,14 +70,11 @@ All transactions are automated, all communication of the bots involved is
 done encrypted by private message, and your script will always check that the
 transaction is correct before signing/pushing it. The worst thing that
 could ever happen here is that one of the parties involves screws up the
-transaction and you reject it and start over. I've only seen this happen
-from unresponsive (timed out) bots. The reputation system will fix this.
+transaction and you reject it and start over.
 
 At the moment, JoinMarket works on Windows, and Linux (including Tails!).
 This project is still young (~1 year), and is still being heavily
-developed. There is a tumbler script already included, but it hiccups if
-a makers bot becomes unresponsive, and you may have to run it again. The
-reputation system will fix this.
+developed, so pay close attention to the [subreddit](https://reddit.com/r/joinmarket) and [github](https://github.com/chris-belcher/joinmarket).
 
 ###Some things still to come:
 
@@ -85,11 +82,7 @@ reputation system will fix this.
 
 * Bitcoin Core/XT plugin
 
-* Support for multisig addresses
-
-* A reputation system for makers
-
-* Further decentralization by adding more irc servers
+* Decentralizing communication channel
 
 ---
 
