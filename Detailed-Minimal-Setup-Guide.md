@@ -22,7 +22,7 @@
 
 ![](https://github.com/tailsjoin/tailsjoin-wiki-pics/blob/master/5_recv-keys-tailsjoin.png)
 
-####C. Enter directory: `cd tailsjoin/`
+####C. Enter folder: `cd tailsjoin/`
 
 ![](https://github.com/tailsjoin/tailsjoin-wiki-pics/blob/master/6_cd-tailsjoin.png)
 
